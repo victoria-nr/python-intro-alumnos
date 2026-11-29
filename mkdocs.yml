@@ -111,3 +111,15 @@ nav:
         - Índice: unidades/u03-control-flujo-sysadmin/soluciones/entregar/index.md
         - Condicionales: unidades/u03-control-flujo-sysadmin/soluciones/entregar/condicionales/index.md
         - Bucles: unidades/u03-control-flujo-sysadmin/soluciones/entregar/bucles/index.md
+  - UT5 - Estructuras de datos:
+    - Presentación: unidades/u05-estructuras-datos/index.md
+    - Alineación RA: unidades/u05-estructuras-datos/alineacion-ra.md
+    - Teoría:
+      - Listas y tuplas: unidades/u05-estructuras-datos/teoria/01-listas-tuplas.md
+      - 'Cadenas y listas: split(), join() y recorridos': unidades/u05-estructuras-datos/teoria/02-cadenas-listas.md
+      - Diccionarios y conjuntos: unidades/u05-estructuras-datos/teoria/03-diccionarios-conjuntos.md
+      - Elegir estructura de datos y primera idea de expresiones regulares: unidades/u05-estructuras-datos/teoria/04-elegir-estructura-regex.md
+    - Ejercicios:
+      - Índice: unidades/u05-estructuras-datos/ejercicios/index.md
+      - Practicar:
+        - Ejercicios para practicar listas: unidades/u05-estructuras-datos/ejercicios/practicar/01-listas.md
