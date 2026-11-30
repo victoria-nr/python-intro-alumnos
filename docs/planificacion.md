@@ -77,11 +77,11 @@ Las tutorías serán normalmente online los lunes por la tarde, en el horario ha
 | 26/10 | 1) UT3: condicionales<br> 2) librerías Python para sysadmin<br> 3) Resolución dudas | Ejercicios para `practicar` de `if` hechos.  Traer algún ejercicio que haya dado problemas. |
 | 09/11 | 1) UT3: bucles `while` y `for` <br> 2) Repaso librerías Python para sysadmin<br> 3) Resolución dudas | Ejercicios para `practicar` de `while` terminados.  Leída la teoría de `for` e intentado algún ejercicio.|
 | 16/11 | Cierre de UT3 y dudas antes de la evaluación | Ejercicios para `practicar` terminados.  Dudas concretas de ejercicios del bloque `entregar` de bucles. |
-| 09/12 | 1) UT5: listas, mutabilidad, copias y recorrido <br>  2) Resolución dudas | Ejercicios para `practicar` de listas intentados. |
-| 11/01 | 1) UT5: diccionarios y elección de estructura  <br>  2) Resolución dudas | Ejercicios para `practicar` de diccionarios intentados. |
-| 18/01 | Resolución dudas ejercicios para `entregar` listas y diccionarios | Ejercicios para `entregar` de diccionarios intentados. |
-| 01/02 | 1) UT6: ficheros  <br>  2) Resolución dudas sobre funciones y módulos | Primeros ejercicios para `practicar` con rutas o ficheros intentados. |
-| 15/02 | 1) Ficheros, `pathlib`, `glob` y tratamiento de errores | Primeros ejercicios para `entregar` intentados |
+| 09/12 (Video) | 1) UT5: listas, mutabilidad, copias y recorrido <br>  2) Resolución dudas | Ejercicios para `practicar` de listas intentados. |
+| 11/01 (Online y presencial)c| 1) UT5: diccionarios y elección de estructura  <br>  2) Resolución dudas | Ejercicios para `practicar` de diccionarios intentados. |
+| 18/01 (Online y presencial) | Resolución dudas ejercicios para `entregar` listas y diccionarios | Ejercicios para `entregar` de diccionarios intentados. |
+| 01/02 (Online y presencial) | 1) UT6: ficheros  <br>  2) Resolución dudas sobre funciones y módulos | Primeros ejercicios para `practicar` con rutas o ficheros intentados. |
+| 15/02 (Online y presencial) | 1) Ficheros, `pathlib`, `glob` y tratamiento de errores | Primeros ejercicios para `entregar` intentados |
 
 ## 5. Entregas semanales
 
