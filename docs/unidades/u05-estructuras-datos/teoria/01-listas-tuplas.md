@@ -199,6 +199,59 @@ print(shopping.index('Aceite'))
 
 Si el valor no existe, `index()` produce `ValueError`.
 
+## Suma, mínimo, máximo y media
+
+Python incluye funciones para realizar cálculos con los elementos de una lista numérica:
+
+- `sum(lista)` devuelve la suma de sus elementos.
+- `min(lista)` devuelve el valor más pequeño.
+- `max(lista)` devuelve el valor más grande.
+
+```python
+numeros = [8, 4, 10, 6]
+
+print(sum(numeros))  # 28
+print(min(numeros))  # 4
+print(max(numeros))  # 10
+```
+
+Estas funciones no modifican la lista ni necesitan que esté ordenada. Se escriben pasando la lista entre paréntesis: `sum(numeros)`, no `numeros.sum()`.
+
+### Calcular la media
+
+La media aritmética se calcula dividiendo la suma de los valores entre la cantidad de elementos. Para ello combinamos `sum()` y `len()`:
+
+```python
+numeros = [8, 4, 10, 6]
+
+media = sum(numeros) / len(numeros)
+print(media)  # 7.0
+```
+
+En este ejemplo, la suma es 28 y hay 4 elementos, por lo que la media es `28 / 4`, es decir, `7.0`.
+
+### Listas vacías
+
+Si la lista está vacía:
+
+- `sum([])` devuelve `0`.
+- `min([])` y `max([])` producen `ValueError`.
+- Calcular la media con `sum(lista) / len(lista)` produce `ZeroDivisionError`, porque la longitud es 0.
+
+Si la lista puede estar vacía, debemos comprobarlo antes:
+
+```python
+numeros = []
+
+if len(numeros) > 0:
+    print("Mínimo:", min(numeros))
+    print("Máximo:", max(numeros))
+    print("Media:", sum(numeros) / len(numeros))
+else:
+    print("La lista está vacía.")
+```
+
+
 ## Recorrer listas
 
 ```python
